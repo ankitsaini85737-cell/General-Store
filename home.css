@@ -1,0 +1,1273 @@
+
+/* ==============================
+   1. GLOBAL STYLING
+============================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f8faf7;
+    color: #26352b;
+    line-height: 1.6;
+}
+
+/* ==============================
+   2. HEADER AND LOGO
+============================== */
+
+.header {
+    background: linear-gradient(135deg, #064e3b, #15803d);
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+.header h1 {
+    font-size: 36px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.header p {
+    font-size: 15px;
+    color: #dcfce7;
+    margin-top: 5px;
+}
+
+/* ==============================
+   3. NAVIGATION BAR
+============================== */
+
+.navbar {
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 28px;
+    padding: 18px 20px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar a {
+    color: #26352b;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #16a34a;
+}
+
+.cart {
+    background-color: #15803d;
+    color: white;
+    padding: 9px 16px;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* ==============================
+   4. HOME BANNER
+============================== */
+
+.banner {
+    min-height: 420px;
+    background:
+        linear-gradient(rgba(0,0,0,0.48), rgba(0,0,0,0.48)),
+        url("https://images.unsplash.com/photo-1542838132-92c53300491e?w=1600")
+        center/cover no-repeat;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 50px 20px;
+}
+
+.banner h1 {
+    font-size: 48px;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.banner p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.shop-button {
+    display: inline-block;
+    background-color: #facc15;
+    color: #173b26;
+    text-decoration: none;
+    padding: 14px 32px;
+    border-radius: 30px;
+    font-weight: bold;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.shop-button:hover {
+    background-color: white;
+    transform: translateY(-4px);
+}
+
+/* ==============================
+   5. SPECIAL OFFERS
+============================== */
+
+.offers {
+    margin: 40px auto;
+    max-width: 1100px;
+    padding: 35px 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #fff7d6, #ffedab);
+    border-radius: 18px;
+    border: 1px solid #f3d77b;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.06);
+}
+
+.offers h2 {
+    color: #b45309;
+    font-size: 29px;
+    margin-bottom: 10px;
+}
+
+.offers h3 {
+    color: #dc2626;
+    font-size: 23px;
+    margin: 10px 0;
+}
+
+.offers p {
+    color: #604b20;
+    font-size: 16px;
+}
+
+/* ==============================
+   6. PRODUCT SECTIONS
+============================== */
+
+.products-section {
+    padding: 45px 25px;
+    text-align: center;
+}
+
+.products-section h2 {
+    color: #14532d;
+    font-size: 30px;
+    margin-bottom: 30px;
+    font-weight: 800;
+}
+
+.product-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 28px;
+}
+
+/* ==============================
+   7. PRODUCT CARDS
+============================== */
+
+.product-card {
+    width: 250px;
+    background-color: white;
+    padding: 16px;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    transition: 0.3s;
+    overflow: hidden;
+}
+
+.product-card:hover {
+    transform: translateY(-9px);
+    box-shadow: 0 12px 28px rgba(0,0,0,0.15);
+}
+
+.product-card img {
+    width: 100%;
+    height: 175px;
+    object-fit: cover;
+    border-radius: 12px;
+    transition: 0.4s;
+}
+
+.product-card:hover img {
+    transform: scale(1.03);
+}
+
+.product-card h3 {
+    color: #26352b;
+    font-size: 19px;
+    margin-top: 15px;
+    margin-bottom: 8px;
+}
+
+.price {
+    color: #15803d;
+    font-size: 18px;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+/* Add to Cart Button */
+
+.product-card button {
+    background: linear-gradient(135deg, #15803d, #16a34a);
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    width: 100%;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.product-card button:hover {
+    background: #064e3b;
+    transform: scale(1.03);
+}
+
+/* ==============================
+   8. CONTACT SECTION
+============================== */
+
+.contact {
+    background-color: #e9f5ec;
+    text-align: center;
+    padding: 45px 20px;
+    margin-top: 30px;
+}
+
+.contact h2 {
+    color: #14532d;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.contact p {
+    color: #405548;
+    font-size: 16px;
+    margin: 8px 0;
+}
+
+/* ==============================
+   9. FOOTER
+============================== */
+
+.footer {
+    background-color: #102d20;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+.footer p {
+    margin: 6px;
+    font-size: 14px;
+    color: #d1e7d7;
+}
+
+/* ==============================
+   10. RESPONSIVE DESIGN
+============================== */
+
+@media (max-width: 768px) {
+
+    .header h1 {
+        font-size: 29px;
+    }
+
+    .navbar {
+        gap: 15px;
+        padding: 15px 10px;
+    }
+
+    .navbar a {
+        font-size: 13px;
+    }
+
+    .banner {
+        min-height: 330px;
+    }
+
+    .banner h1 {
+        font-size: 32px;
+    }
+
+    .banner p {
+        font-size: 15px;
+    }
+
+    .products-section h2 {
+        font-size: 25px;
+    }
+
+    .product-card {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .offers {
+        margin: 25px 15px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .navbar {
+        gap: 12px;
+    }
+
+    .banner h1 {
+        font-size: 27px;
+    }
+
+    .offers h2 {
+        font-size: 24px;
+    }
+
+    .offers h3 {
+        font-size: 19px;
+    }
+
+}
+
+/* =================================
+   1. GLOBAL STYLING
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f7faf7;
+    color: #26352b;
+    line-height: 1.6;
+}
+
+
+/* =================================
+   2. HEADER
+================================= */
+
+.header {
+    background: linear-gradient(135deg, #064e3b, #16a34a);
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+.header h1 {
+    font-size: 36px;
+    font-weight: 800;
+}
+
+.header p {
+    font-size: 15px;
+    color: #dcfce7;
+    margin-top: 5px;
+}
+
+
+/* =================================
+   3. NAVIGATION BAR
+================================= */
+
+.navbar {
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 28px;
+    padding: 18px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #26352b;
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #16a34a;
+}
+
+
+/* =================================
+   4. MAIN OFFER BANNER
+================================= */
+
+.banner {
+    min-height: 420px;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.50), rgba(0,0,0,0.50)),
+    url("https://images.unsplash.com/photo-1542838132-92c53300491e?w=1600")
+    center/cover no-repeat;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: white;
+    padding: 40px 20px;
+}
+
+.banner h1 {
+    font-size: 48px;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.banner p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+
+/* Shop Now Button */
+
+.shop-button {
+    display: inline-block;
+    background-color: #facc15;
+    color: #173b26;
+    text-decoration: none;
+    padding: 13px 30px;
+    border-radius: 30px;
+    font-weight: bold;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.shop-button:hover {
+    background-color: white;
+    transform: translateY(-4px);
+}
+
+
+/* =================================
+   5. SPECIAL OFFERS SECTION
+================================= */
+
+.offers {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 35px 20px;
+
+    text-align: center;
+
+    background: linear-gradient(135deg, #fff3c4, #ffe08a);
+
+    border-radius: 18px;
+    border: 1px solid #f3d77b;
+
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+}
+
+.offers h2 {
+    color: #b45309;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.offers h3 {
+    color: #dc2626;
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.offers p {
+    color: #604b20;
+    font-size: 16px;
+}
+
+
+/* =================================
+   6. PRODUCTS SECTION
+================================= */
+
+.products-section {
+    padding: 45px 25px;
+    text-align: center;
+}
+
+.products-section h2 {
+    color: #14532d;
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 35px;
+}
+
+.product-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 28px;
+}
+
+
+/* =================================
+   7. PRODUCT OFFER CARDS
+================================= */
+
+.product-card {
+    width: 250px;
+    background-color: white;
+    padding: 16px;
+
+    border-radius: 16px;
+
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+
+    transition: 0.3s;
+    overflow: hidden;
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+
+    box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+}
+
+.product-card img {
+    width: 100%;
+    height: 175px;
+
+    object-fit: cover;
+
+    border-radius: 12px;
+
+    transition: 0.4s;
+}
+
+.product-card:hover img {
+    transform: scale(1.04);
+}
+
+.product-card h3 {
+    font-size: 19px;
+    color: #26352b;
+    margin-top: 15px;
+    margin-bottom: 8px;
+}
+
+
+/* Original Price */
+
+.product-card del {
+    color: #999;
+    font-size: 15px;
+}
+
+
+/* Discounted Price */
+
+.price {
+    color: #15803d;
+    font-size: 20px;
+    font-weight: 800;
+    margin: 8px 0;
+}
+
+
+/* Discount Badge */
+
+.product-card h4 {
+    display: inline-block;
+
+    background-color: #fee2e2;
+    color: #dc2626;
+
+    padding: 6px 14px;
+
+    border-radius: 20px;
+
+    font-size: 14px;
+    margin: 8px 0 15px;
+}
+
+
+/* Product Shop Button */
+
+.product-card .shop-button {
+    display: block;
+    background: linear-gradient(135deg, #15803d, #16a34a);
+
+    color: white;
+
+    padding: 11px;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.product-card .shop-button:hover {
+    background: #064e3b;
+    color: white;
+}
+
+
+/* =================================
+   8. COUPON SECTION
+================================= */
+
+.offers:last-of-type {
+    background: linear-gradient(135deg, #064e3b, #15803d);
+    border: none;
+}
+
+.offers:last-of-type h2,
+.offers:last-of-type h3,
+.offers:last-of-type p {
+    color: white;
+}
+
+
+/* =================================
+   9. WHY SHOP WITH US
+================================= */
+
+.contact {
+    background-color: #e9f5ec;
+
+    text-align: center;
+
+    padding: 45px 20px;
+    margin-top: 30px;
+}
+
+.contact h2 {
+    color: #14532d;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.contact p {
+    color: #405548;
+    font-size: 16px;
+    margin: 12px 0;
+}
+
+
+/* =================================
+   10. FOOTER
+================================= */
+
+.footer {
+    background-color: #102d20;
+    color: white;
+
+    text-align: center;
+
+    padding: 30px 15px;
+}
+
+.footer h3 {
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.footer p {
+    color: #d1e7d7;
+    font-size: 14px;
+    margin: 6px;
+}
+
+
+/* =================================
+   11. RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 768px) {
+
+    .header h1 {
+        font-size: 29px;
+    }
+
+    .navbar {
+        gap: 15px;
+        padding: 15px 10px;
+    }
+
+    .navbar a {
+        font-size: 13px;
+    }
+
+    .banner {
+        min-height: 330px;
+    }
+
+    .banner h1 {
+        font-size: 32px;
+    }
+
+    .banner p {
+        font-size: 15px;
+    }
+
+    .products-section h2 {
+        font-size: 26px;
+    }
+
+    .product-card {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .offers {
+        margin: 25px 15px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .banner h1 {
+        font-size: 27px;
+    }
+
+    .offers h2 {
+        font-size: 24px;
+    }
+
+    .offers h3 {
+        font-size: 20px;
+    }
+
+}
+
+
+/* =====================================
+   1. GLOBAL STYLING
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f7faf7;
+    color: #26352b;
+    line-height: 1.6;
+}
+
+
+/* =====================================
+   2. HEADER AND LOGO
+===================================== */
+
+.header {
+    background: linear-gradient(135deg, #064e3b, #16a34a);
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+.header h1 {
+    font-size: 36px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.header p {
+    color: #dcfce7;
+    font-size: 15px;
+    margin-top: 5px;
+}
+
+
+/* =====================================
+   3. NAVIGATION BAR
+===================================== */
+
+.navbar {
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 28px;
+    padding: 18px 20px;
+
+    box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #26352b;
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #16a34a;
+}
+
+
+/* =====================================
+   4. CONTACT BANNER
+===================================== */
+
+.contact-banner {
+    min-height: 300px;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+    url("https://images.unsplash.com/photo-1542838132-92c53300491e?w=1600")
+    center/cover no-repeat;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: white;
+    padding: 40px 20px;
+}
+
+.contact-banner h1 {
+    font-size: 48px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.contact-banner p {
+    font-size: 17px;
+    margin: 5px 0;
+}
+
+
+/* =====================================
+   5. CONTACT MAIN SECTION
+===================================== */
+
+.contact-section {
+    padding: 55px 25px;
+    text-align: center;
+}
+
+.contact-section > h2 {
+    color: #14532d;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.contact-section > p {
+    color: #64748b;
+    font-size: 16px;
+    margin-bottom: 35px;
+}
+
+
+/* =====================================
+   6. CONTACT CONTAINER
+===================================== */
+
+.contact-container {
+    max-width: 1100px;
+    margin: auto;
+
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 30px;
+
+    text-align: left;
+}
+
+
+/* =====================================
+   7. CONTACT INFORMATION
+===================================== */
+
+.contact-info {
+    flex: 1;
+    min-width: 280px;
+
+    background: linear-gradient(135deg, #064e3b, #15803d);
+
+    color: white;
+    padding: 35px;
+
+    border-radius: 16px;
+
+    box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+}
+
+.contact-info h2 {
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+.info-box {
+    background: rgba(255,255,255,0.10);
+
+    padding: 17px;
+    margin-bottom: 16px;
+
+    border-radius: 10px;
+
+    transition: 0.3s;
+}
+
+.info-box:hover {
+    background: rgba(255,255,255,0.20);
+    transform: translateX(5px);
+}
+
+.info-box h3 {
+    font-size: 17px;
+    margin-bottom: 7px;
+    color: #facc15;
+}
+
+.info-box p {
+    font-size: 14px;
+    color: #f0fdf4;
+    overflow-wrap: anywhere;
+}
+
+
+/* =====================================
+   8. CONTACT FORM
+===================================== */
+
+.contact-form {
+    flex: 1;
+    min-width: 280px;
+
+    background-color: white;
+
+    padding: 35px;
+
+    border-radius: 16px;
+
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+}
+
+.contact-form h2 {
+    color: #14532d;
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+
+/* Form Labels */
+
+.contact-form label {
+    display: block;
+
+    color: #26352b;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    margin-bottom: 7px;
+}
+
+
+/* Input Fields */
+
+.contact-form input,
+.contact-form textarea {
+
+    width: 100%;
+
+    padding: 13px 15px;
+
+    margin-bottom: 18px;
+
+    border: 1px solid #d1d5db;
+
+    border-radius: 8px;
+
+    font-size: 14px;
+
+    font-family: inherit;
+
+    outline: none;
+
+    transition: 0.3s;
+}
+
+
+/* Input Focus Effect */
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+
+    border-color: #16a34a;
+
+    box-shadow: 0 0 0 3px rgba(22,163,74,0.12);
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+
+/* =====================================
+   9. SEND MESSAGE BUTTON
+===================================== */
+
+.contact-form button {
+
+    width: 100%;
+
+    background: linear-gradient(135deg, #15803d, #16a34a);
+
+    color: white;
+
+    border: none;
+
+    padding: 14px;
+
+    border-radius: 8px;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.contact-form button:hover {
+
+    background: #064e3b;
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 5px 15px rgba(21,128,61,0.25);
+}
+
+
+/* =====================================
+   10. GOOGLE MAP SECTION
+===================================== */
+
+.map-section {
+    padding: 45px 25px;
+    text-align: center;
+}
+
+.map-section h2 {
+    color: #14532d;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.map-section p {
+    color: #64748b;
+    margin-bottom: 25px;
+}
+
+.map-section iframe {
+    max-width: 1100px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.10);
+}
+
+
+/* =====================================
+   11. SOCIAL MEDIA SECTION
+===================================== */
+
+.social-section {
+    text-align: center;
+
+    padding: 45px 20px;
+
+    background-color: #e9f5ec;
+}
+
+.social-section h2 {
+    color: #14532d;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.social-section p {
+    color: #64748b;
+    margin-bottom: 25px;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.social-links a {
+    display: inline-block;
+
+    background-color: #15803d;
+
+    color: white;
+
+    text-decoration: none;
+
+    padding: 12px 25px;
+
+    border-radius: 25px;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    background-color: #064e3b;
+    transform: translateY(-4px);
+}
+
+
+/* =====================================
+   12. FOOTER
+===================================== */
+
+.footer {
+    background-color: #102d20;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 30px 15px;
+}
+
+.footer h2 {
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.footer p {
+    color: #d1e7d7;
+    font-size: 14px;
+    margin: 7px 0;
+}
+
+
+/* =====================================
+   13. RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 768px) {
+
+    .header h1 {
+        font-size: 29px;
+    }
+
+    .navbar {
+        gap: 15px;
+        padding: 15px 10px;
+    }
+
+    .navbar a {
+        font-size: 13px;
+    }
+
+    .contact-banner {
+        min-height: 250px;
+    }
+
+    .contact-banner h1 {
+        font-size: 34px;
+    }
+
+    .contact-section > h2 {
+        font-size: 26px;
+    }
+
+    .contact-container {
+        flex-direction: column;
+    }
+
+    .contact-info,
+    .contact-form {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .map-section iframe {
+        height: 280px;
+    }
+}
+
+
+@media (max-width: 480px) {
+
+    .contact-banner h1 {
+        font-size: 29px;
+    }
+
+    .contact-info,
+    .contact-form {
+        padding: 22px;
+    }
+
+    .social-links {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .social-links a {
+        width: 200px;
+    }
+
+}
